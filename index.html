@@ -26,7 +26,7 @@ strong { font-weight: 600; }
 </head>
 <body>
 <h1>Galplay 隐私政策</h1>
-<p><strong>最后更新：2026 年 12 月 8 日</strong></p>
+<p><strong>最后更新：2026 年 12 月 25 日</strong></p>
 <hr>
 
 <h2>概述</h2>
@@ -91,8 +91,8 @@ strong { font-weight: 600; }
 <li>App 版本与构建号、系统版本和设备型号（不含设备唯一标识）；</li>
 <li>文本诊断报告，包含本次运行概况及截至出错时近期的运行日志，例如出错的组件、资源或脚本位置名称、行号、错误代码和失败摘要。</li>
 </ul>
-<p>文本诊断可包含少量最近显示的剧情文本（可能含你设置的游戏内名称）、失败前的关键操作及 当时的游戏进度信息，以帮助定位问题；不包含整份游戏脚本、游戏文件或键盘输入流。 文本报告发送前沿用现有的敏感信息过滤，必要的游戏内相对资源名称可能保留。 报告不包含设备标识符或广告标识符。相关运行日志有大小限制；报告在后台发送，网络不可用时 会在本机暂存已获准发送的内容并稍后重试，重试次数有上限。</p>
-<p><strong>存档副本。</strong> 对于能可靠关联到游戏的报告，App 会尝试将该游戏的可用存档副本打包为 <code>.galsave</code> 附件。App 使用稳定的存档快照，或在可安全读取时复制已有存档，不要求引擎额外保存， 也不改动原存档。采集时间可能晚于故障发生时间，附件不保证包含尚未完成写入的最新进度。 原生存档副本可能包含游戏内名称、游戏内设置及游戏保存的其他内容；它不会按文本日志的规则过滤。 附件通过同一需求记录的既有消息附件通道上传，沿用单个附件 <strong>16 MiB</strong> 的大小上限， 不引入新的第三方 SDK。没有可用包、来源暂忙、包过大或无法确认关联等情况，会记录未附带存档的原因； 不会以其他游戏或后续新会话的存档代替。</p>
+<p>文本诊断可包含少量最近显示的剧情文本（可能含你设置的游戏内名称）、失败前的关键操作及 当时的游戏进度信息，以帮助定位问题；不包含整份游戏脚本、游戏文件或键盘输入流。 文本报告按 App 记录的原样发送，不做过滤，可能包含文件路径、网址和游戏自身输出的内容。 报告不包含设备标识符或广告标识符。相关运行日志有大小限制；报告在后台发送，网络不可用时 会在本机暂存已获准发送的内容并稍后重试，重试次数有上限。</p>
+<p><strong>存档副本。</strong> 对于能可靠关联到游戏的报告，App 会尝试将该游戏的可用存档副本打包为 <code>.galsave</code> 附件。App 使用稳定的存档快照，或在可安全读取时复制已有存档，不要求引擎额外保存， 也不改动原存档。采集时间可能晚于故障发生时间，附件不保证包含尚未完成写入的最新进度。 原生存档副本可能包含游戏内名称、游戏内设置及游戏保存的其他内容。 附件通过同一需求记录的既有消息附件通道上传，沿用单个附件 <strong>16 MiB</strong> 的大小上限， 不引入新的第三方 SDK。没有可用包、来源暂忙、包过大或无法确认关联等情况，会记录未附带存档的原因； 不会以其他游戏或后续新会话的存档代替。</p>
 <p>Apple MetricKit 提供的系统崩溃证据若不能可靠关联到某个游戏，只发送系统诊断，并将存档状态 标为「无对应游戏」；不会使用最近游玩的游戏来推断或补充存档。</p>
 <p>若 App 已从权益服务取得你的 Galplay ID（GP ID，见第 7 节），适配需求和诊断报告会附带 它，以便你联系我们时找到对应记录；这些记录因此与你的 GP ID 关联。</p>
 <p>提交后，App 会用服务器返回的请求编号查询处理状态和开发者回复；「我的需求」列表只保存 在本机。</p>
@@ -134,7 +134,7 @@ strong { font-weight: 600; }
 <p>如有疑问，请联系：<strong>zhongzhyu@gmail.com</strong></p>
 <hr>
 <h1>Galplay Privacy Policy</h1>
-<p><strong>Last updated: December 8, 2026</strong></p>
+<p><strong>Last updated: December 25, 2026</strong></p>
 <h2>Overview</h2>
 <p>Galplay plays visual novels that you import on your iPhone or iPad, using Ren&#x27;Py, Kirikiri, ONScripter, and other engines. The app requires no account and has no ads or third-party analytics or tracking SDKs. It does not upload complete game files to Galplay&#x27;s servers. To provide the trial and purchases, the app automatically syncs the Apple transaction information described in section 7 with Galplay&#x27;s entitlement service. It sends the app and device information described in section 2 with announcement checks, and the launch statistics described in section 8 (game title, engine, play time) while you play. Section 6 explains compatibility requests you submit and diagnostic reports, related logs, and available copies of the associated game&#x27;s saves sent with your confirmation or ongoing permission.</p>
 <h2>Data that stays on your device</h2>
@@ -159,8 +159,8 @@ strong { font-weight: 600; }
 <li>The app version and build number, OS version, and device model (not a unique device ID);</li>
 <li>A text diagnostic report with the run overview and recent logs at the failure, including component or resource names, script locations, line numbers, error codes, and failure summaries.</li>
 </ul>
-<p>Text diagnostics may include a small amount of recently shown story text (which may contain in-game names you set), key actions before the failure, and game progress information at that time to help locate the problem. They do not include the complete game script, game files, or keyboard input streams. Text reports use the existing sensitive-information filtering before transmission; necessary relative resource names inside the game may remain. Reports do not include device or advertising identifiers. Related run logs have size limits. Reports are sent in the background; if the network is unavailable, authorized content is kept on the device for later retries, up to a limited number of attempts.</p>
-<p><strong>Save copies.</strong> For reports reliably associated with a game, the app attempts to package available copies of that game&#x27;s saves as a <code>.galsave</code> attachment. It uses a stable save snapshot or copies existing saves when they can be read safely. It does not ask the engine to save again or change the original saves. Collection may happen after the failure, so the attachment may not contain the latest progress from an unfinished write. Native save copies may contain in-game names, in-game settings, and other content stored by the game; they are not filtered under the text-log rules. The attachment uses the existing message attachment channel for the same request, with the existing <strong>16 MiB</strong> limit per attachment and no new third-party SDK. If no package is available, the source is busy, the package is too large, or the association cannot be confirmed, the reason for omitting the save is recorded. Saves from another game or a later session are not used as substitutes.</p>
+<p>Text diagnostics may include a small amount of recently shown story text (which may contain in-game names you set), key actions before the failure, and game progress information at that time to help locate the problem. They do not include the complete game script, game files, or keyboard input streams. Text reports are sent as the app recorded them, without filtering, and may contain file paths, web addresses, and text printed by the game itself. Reports do not include device or advertising identifiers. Related run logs have size limits. Reports are sent in the background; if the network is unavailable, authorized content is kept on the device for later retries, up to a limited number of attempts.</p>
+<p><strong>Save copies.</strong> For reports reliably associated with a game, the app attempts to package available copies of that game&#x27;s saves as a <code>.galsave</code> attachment. It uses a stable save snapshot or copies existing saves when they can be read safely. It does not ask the engine to save again or change the original saves. Collection may happen after the failure, so the attachment may not contain the latest progress from an unfinished write. Native save copies may contain in-game names, in-game settings, and other content stored by the game. The attachment uses the existing message attachment channel for the same request, with the existing <strong>16 MiB</strong> limit per attachment and no new third-party SDK. If no package is available, the source is busy, the package is too large, or the association cannot be confirmed, the reason for omitting the save is recorded. Saves from another game or a later session are not used as substitutes.</p>
 <p>If system crash evidence from Apple MetricKit cannot be reliably associated with a game, only system diagnostics are sent and the save status is marked <strong>no associated game</strong>. The app does not infer an association or attach saves from the most recently played game.</p>
 <p>If the app has received your Galplay ID (GP ID, see section 7) from the entitlement service, it is attached to requests and reports so that we can find them when you contact us; those records are therefore linked to your GP ID.</p>
 <p>After submitting, the app uses the request number returned by the server to check the status and developer reply. The My requests list is stored only on your device.</p>
